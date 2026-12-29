@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://moaawenostaz.netlify.app/sitemap.xml
