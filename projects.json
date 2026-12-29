@@ -1,0 +1,28 @@
+[
+  {
+    "id": "reel-a",
+    "title": "ريل تعليمي",
+    "desc": "ريل عن الملزمة: بتاخد منك أسبوع… تخلص في يوم.",
+    "type": "reel",
+    "kind": "video",
+    "media": "./assets/reel-a.mp4",
+    "poster": "./assets/reel-a-poster.jpg"
+  },
+  {
+    "id": "reel-b",
+    "title": "ريل الخدمات",
+    "desc": "ريل تعريفي بالخدمات في خمس شرائح.",
+    "type": "reel",
+    "kind": "video",
+    "media": "./assets/reel-b.mp4",
+    "poster": "./assets/reel-b-poster.jpg"
+  },
+  {
+    "id": "banner",
+    "title": "تصميم بوستات",
+    "desc": "بانر للصفحة: «كل اللي المدرس محتاجه.. في مكان واحد».",
+    "type": "design",
+    "kind": "image",
+    "media": "./assets/banner.jpg"
+  }
+]
