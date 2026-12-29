@@ -222,6 +222,11 @@
 
   function $(id) { return document.getElementById(id); }
 
+  function absUrl(path) {
+    if (!path) return path;
+    return path.indexOf('./') === 0 ? '/' + path.slice(2) : path;
+  }
+
   function msg(id, text, kind) {
     var node = $(id);
     node.textContent = text || '';
@@ -410,7 +415,7 @@
       thumb.className = 'thumb';
       if (p.poster || p.kind === 'image') {
         var img = document.createElement('img');
-        img.src = p.poster || p.media;
+        img.src = absUrl(p.poster || p.media);
         img.alt = '';
         thumb.appendChild(img);
       }
@@ -560,8 +565,8 @@
     var prepare = isVideo
       ? videoPoster(file).then(function (blob) {
           posterBlob = blob;
-          ext = (file.name.match(/\.(mp4|webm|mov)$/i) || [])[1];
-          ext = ext ? ext.toLowerCase() : 'mp4';
+          var sub = (file.type || '').split('/')[1];
+          ext = sub === 'webm' ? 'webm' : (sub === 'quicktime' ? 'mov' : 'mp4');
         })
       : imageToJpeg(file).then(function (blob) {
           mediaBlob = blob;
