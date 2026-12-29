@@ -24,14 +24,5 @@
     "type": "design",
     "kind": "image",
     "media": "./assets/banner.jpg"
-  },
-  {
-    "id": "my8klt2bl9gb",
-    "title": "ريل تجريبي",
-    "desc": "تجربة إضافة فيديو من اللوحة، هيتشال بعد التجربة.",
-    "type": "reel",
-    "kind": "video",
-    "media": "./media/my8klt2bl9gb.mp4",
-    "poster": "./media/my8klt2bl9gb-poster.jpg"
   }
 ]
