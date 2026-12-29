@@ -24,13 +24,5 @@
     "type": "design",
     "kind": "image",
     "media": "./assets/banner.jpg"
-  },
-  {
-    "id": "my8kfym5gaji",
-    "title": "مشروع تجريبي",
-    "desc": "تجربة إضافة مشروع من اللوحة، هيتشال بعد التجربة.",
-    "type": "design",
-    "kind": "image",
-    "media": "./media/my8kfym5gaji.jpg"
   }
 ]
